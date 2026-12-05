@@ -1,0 +1,20 @@
+{
+  "name": "ansys_units",
+  "package": "ansys-units",
+  "version": "1.0.0",
+  "title": "مكتبة ansys_units — مكتبة ansys للغة APL للغة APL",
+  "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
+  "entry": "ansys_units_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansys-units"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansys_units"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansys_units"
+}
